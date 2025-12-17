@@ -1,0 +1,12 @@
+/* Ẩn header của Simple Browser (Nơi chứa thanh địa chỉ) */
+.codicon-simple-browser-header,
+.simple-browser-header {
+    display: none !important;
+    height: 0 !important;
+    visibility: hidden !important;
+}
+
+/* (Tùy chọn) Ẩn nút "Open in new window" để thí sinh không mở tab mới ra ngoài */
+.action-label.codicon.codicon-link-external {
+    display: none !important;
+}

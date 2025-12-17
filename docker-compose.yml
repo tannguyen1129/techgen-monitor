@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  test-candidate:
+    build: .
+    ports:
+      - "8080:8080"
+    cap_add:         
+      - NET_ADMIN    
+    environment:
+      - PASSWORD=techgen_demo
